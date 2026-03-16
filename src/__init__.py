@@ -1,0 +1,3 @@
+"""
+AI README Generator package.
+"""
